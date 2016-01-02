@@ -21,10 +21,14 @@
 
 # To-do
 ### Phase 4
-- Lives (maybe start off with unlimited, then limit it later after menu is added)
+- Lives (default: 5)
 - Multiple levels
 - Extra task: Add page with applet to website
 - Scoring
+    - Large asteroid: 20 points
+    - Medium asteroid: 50 points
+    - Small asteroid: 100 points
+    - Alien: 250 points
 - Ship spawn effect
 
 ### Phase 5
